@@ -1,2 +1,0 @@
-Welcome!
-**# ### **Automatic Control Theory****
